@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Smart Study Planner 🧠</h1>
+        <div class="theme-toggle-container">
+            <button id="darkModeToggle">Toggle Dark Mode</button>
+        </div>
+    </header>
+
+    <div class="container">
+
+        <section class="task-form">
+            <h2>Add New Goal/Task</h2>
+            <input type="text" id="taskName" placeholder="Task Name (e.g., Study JS Arrays)" required>
+            <input type="date" id="dueDate" required>
+            <select id="priority">
+                <option value="High">Priority: High</option>
+                <option value="Medium" selected>Priority: Medium</option>
+                <option value="Low">Priority: Low</option>
+            </select>
+            <button id="addTaskBtn">Add Task</button>
+        </section>
+
+        <section class="task-list-section">
+            <h2>Current Study Goals</h2>
+            <div class="filters">
+                <button onclick="renderTasks('all')">All</button>
+                <button onclick="renderTasks('active')">Active</button>
+                <button onclick="renderTasks('completed')">Completed</button>
+            </div>
+            <ul id="taskList">
+                </ul>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
